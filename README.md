@@ -34,8 +34,6 @@ AI/ML · Full-Stack Development · Software Engineering · Quantum AI
 
 I’m always interested in connecting with people who enjoy building, experimenting and sharing ideas.
 
-LinkedIn · GitHub
-
 ⸻
 
 Building, breaking, learning, and building again.
