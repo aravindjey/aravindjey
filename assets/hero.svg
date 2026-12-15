@@ -1,0 +1,530 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" fill="none">
+  <defs>
+    <!-- Studio Background -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#04060B" />
+      <stop offset="50%" stop-color="#080C17" />
+      <stop offset="100%" stop-color="#06121C" />
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1000" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.7" />
+      <stop offset="45%" stop-color="#2DD4BF" stop-opacity="0.6" />
+      <stop offset="75%" stop-color="#818CF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.8" />
+    </linearGradient>
+
+    <!-- 3D Embossed Name Gradient -->
+    <linearGradient id="nameGrad" x1="0" y1="95" x2="0" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#64748B" />
+    </linearGradient>
+
+    <linearGradient id="accentRule" x1="0" y1="0" x2="340" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Holographic Scanline Overlay Pattern -->
+    <pattern id="holoScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#5EEAD4" stroke-opacity="0.14" stroke-width="1" />
+    </pattern>
+
+    <!-- Hologram Projection Beams (Upward Cones) -->
+    <linearGradient id="beamZero" x1="0" y1="22" x2="0" y2="-62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="beamOne" x1="0" y1="22" x2="0" y2="-62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.52" />
+      <stop offset="55%" stop-color="#2DD4BF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="beamCore" x1="745" y1="262" x2="745" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- 3D Cube Faces (Outer Holographic Glass Shell) -->
+    <linearGradient id="cubeTop" x1="-64" y1="-74" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#1E293B" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.34" />
+    </linearGradient>
+
+    <linearGradient id="cubeLeft" x1="-64" y1="-37" x2="0" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#312E81" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#090D18" stop-opacity="0.74" />
+    </linearGradient>
+
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="64" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#115E59" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#06121A" stop-opacity="0.82" />
+    </linearGradient>
+
+    <!-- Inner Glowing Core Faces -->
+    <linearGradient id="coreTop" x1="-30" y1="-35" x2="30" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCFBF1" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <linearGradient id="coreLeft" x1="-30" y1="-17" x2="0" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#3730A3" />
+    </linearGradient>
+    <linearGradient id="coreRight" x1="0" y1="0" x2="30" y2="35" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </linearGradient>
+
+    <!-- 3D Holographic Mini Crystal 0 (Violet/Cyan) -->
+    <linearGradient id="holo0Top" x1="-22" y1="-26" x2="22" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="holo0Left" x1="-22" y1="-13" x2="0" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.82" />
+    </linearGradient>
+    <linearGradient id="holo0Right" x1="0" y1="0" x2="22" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.85" />
+    </linearGradient>
+
+    <!-- 3D Holographic Mini Crystal 1 (Cyan/Emerald) -->
+    <linearGradient id="holo1Top" x1="-22" y1="-26" x2="22" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CCFBF1" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.52" />
+    </linearGradient>
+    <linearGradient id="holo1Left" x1="-22" y1="-13" x2="0" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#083344" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="holo1Right" x1="0" y1="0" x2="22" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#042F2E" stop-opacity="0.88" />
+    </linearGradient>
+
+    <!-- 3D Glossy Orbiting Sphere Gradients -->
+    <radialGradient id="orbCyan" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#5EEAD4" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </radialGradient>
+
+    <radialGradient id="orbViolet" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#A5B4FC" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </radialGradient>
+
+    <!-- 3D Orbital Ring Gradient -->
+    <linearGradient id="orbitGrad" x1="-114" y1="31" x2="114" y2="-31" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.7" />
+    </linearGradient>
+
+    <!-- Atmospheric Lighting -->
+    <radialGradient id="stageGlow" cx="74%" cy="48%" r="38%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24" />
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#04060B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#04060B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="floorMaskGrad" cx="745" cy="250" r="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="68%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <mask id="floorMask">
+      <rect x="460" y="120" width="540" height="220" fill="url(#floorMaskGrad)" />
+    </mask>
+
+    <!-- Exact 3D Orbital Paths for SMIL animateMotion -->
+    <path id="orbitPathMain" d="M 110,-31 A 114,34 -16 1,1 -110,31 A 114,34 -16 1,1 110,-31 Z" />
+    <path id="orbitPathSec" d="M -96,-39 A 104,30 22 1,1 96,39 A 104,30 22 1,1 -96,-39 Z" />
+
+    <!-- Filters -->
+    <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="coreBloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.72" />
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="998" height="338" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+
+    @keyframes levitateCube {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-11px); }
+    }
+
+    @keyframes levitateCore {
+      0%, 100% { transform: translateY(2px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes levitateZero {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+
+    @keyframes levitateOne {
+      0%, 100% { transform: translateY(-2px); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes floatVoxelA {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(4px, -11px); }
+    }
+
+    @keyframes floatVoxelB {
+      0%, 100% { transform: translate(0px, 0px); }
+      50% { transform: translate(-5px, -9px); }
+    }
+
+    @keyframes shadowPulse {
+      0%, 100% { opacity: 0.92; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.84); }
+    }
+
+    @keyframes holoFlicker {
+      0%, 92%, 100% { opacity: 1; }
+      94% { opacity: 0.78; }
+      96% { opacity: 0.96; }
+      98% { opacity: 0.82; }
+    }
+
+    @keyframes pulseBeam {
+      0% { stroke-dashoffset: 180; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes ringRise {
+      0% { transform: translateY(8px); opacity: 0; }
+      30% { opacity: 0.65; }
+      100% { transform: translateY(-26px); opacity: 0; }
+    }
+
+    @keyframes moteDrift {
+      0% { transform: translateY(16px); opacity: 0; }
+      25% { opacity: 0.85; }
+      85% { opacity: 0.4; }
+      100% { transform: translateY(-48px); opacity: 0; }
+    }
+
+    @keyframes dotLive {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+
+    .float-cube { animation: levitateCube 4.2s ease-in-out infinite; }
+    .float-core { animation: levitateCore 3.1s ease-in-out infinite 0.4s; }
+    .float-zero { animation: levitateZero 3.6s ease-in-out infinite 0.2s; }
+    .float-one { animation: levitateOne 3.8s ease-in-out infinite 0.9s; }
+    .voxel-a { animation: floatVoxelA 5.2s ease-in-out infinite; }
+    .voxel-b { animation: floatVoxelB 4.6s ease-in-out infinite 1.1s; }
+    .cast-shadow { transform-origin: 745px 262px; animation: shadowPulse 4.2s ease-in-out infinite; }
+    .holo-shimmer { animation: holoFlicker 6s ease-in-out infinite; }
+    .beam-flow { stroke-dasharray: 24 156; animation: pulseBeam 2.1s linear infinite; }
+    .beam-flow-2 { stroke-dasharray: 24 156; animation: pulseBeam 2.1s linear infinite 1.05s; }
+    .beam-flow-3 { stroke-dasharray: 16 164; animation: pulseBeam 2.8s linear infinite 0.6s; }
+    .holo-ring-1 { animation: ringRise 3.2s ease-out infinite; }
+    .holo-ring-2 { animation: ringRise 3.2s ease-out infinite 1.6s; }
+    .mote-1 { animation: moteDrift 4.4s linear infinite; }
+    .mote-2 { animation: moteDrift 5.2s linear infinite 1.4s; }
+    .mote-3 { animation: moteDrift 3.9s linear infinite 2.3s; }
+    .mote-4 { animation: moteDrift 4.8s linear infinite 0.8s; }
+    .live-dot { animation: dotLive 2.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Canvas -->
+  <g clip-path="url(#heroClip)">
+    <rect x="0" y="0" width="1000" height="340" fill="url(#bg)" />
+    <rect x="0" y="0" width="1000" height="340" fill="url(#stageGlow)" />
+
+    <!-- Specular Top Glass Edge -->
+    <line x1="24" y1="2" x2="976" y2="2" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1" />
+
+    <!-- 3D ISOMETRIC PERSPECTIVE FLOOR GRID -->
+    <g mask="url(#floorMask)" stroke="#334155" stroke-width="0.9" opacity="0.58">
+      <line x1="485" y1="220" x2="845" y2="400" />
+      <line x1="525" y1="200" x2="885" y2="380" />
+      <line x1="565" y1="180" x2="925" y2="360" />
+      <line x1="605" y1="160" x2="965" y2="340" />
+      <line x1="645" y1="140" x2="1005" y2="320" />
+      <line x1="685" y1="120" x2="1045" y2="300" />
+      <line x1="1005" y1="220" x2="645" y2="400" />
+      <line x1="965" y1="200" x2="605" y2="380" />
+      <line x1="925" y1="180" x2="565" y2="360" />
+      <line x1="885" y1="160" x2="525" y2="340" />
+      <line x1="845" y1="140" x2="485" y2="320" />
+      <line x1="805" y1="120" x2="445" y2="300" />
+    </g>
+
+    <!-- Central Holographic Projection Cone Seated Seamlessly on 3D Emitter Ring -->
+    <path d="M682 260 A63 18 0 0 0 808 260 L832 146 L658 146 Z" fill="url(#beamCore)" />
+
+    <!-- Floor Cast Shadow + Holographic Emitter Ring under Core -->
+    <g class="cast-shadow">
+      <ellipse cx="745" cy="262" rx="94" ry="30" fill="#000000" opacity="0.72" />
+      <ellipse cx="745" cy="260" rx="74" ry="22" fill="url(#floorGlow)" />
+      <ellipse cx="745" cy="260" rx="52" ry="15" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 4" fill="none" />
+    </g>
+  </g>
+
+  <!-- Outer Card Hairline Border -->
+  <rect x="1" y="1" width="998" height="338" rx="18" stroke="url(#cardBorder)" stroke-width="1.3" />
+
+  <!-- Corner Crosshairs -->
+  <g stroke="#334155" stroke-width="1.1" opacity="0.75">
+    <path d="M22 22 h9 M22 22 v9" />
+    <path d="M978 22 h-9 M978 22 v9" />
+    <path d="M22 318 h9 M22 318 v-9" />
+    <path d="M978 318 h-9 M978 318 v-9" />
+  </g>
+
+  <!-- LEFT: 3D EMBOSSED EDITORIAL IDENTITY -->
+  <g transform="translate(56, 0)">
+    <rect x="0" y="54" width="194" height="28" rx="14" fill="#020617" />
+    <rect x="0" y="52" width="194" height="26" rx="13" fill="#0F172A" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1" />
+    <circle cx="15" cy="65" r="3.5" fill="#2DD4BF" class="live-dot" filter="url(#neonGlow)" />
+    <text x="28" y="69" class="mono" font-size="11" fill="#CBD5E1" letter-spacing="1.4">ONLINE · 0 → 1 · AI</text>
+
+    <text x="0" y="152" class="sans" font-size="58" font-weight="700" fill="url(#nameGrad)" letter-spacing="-1.4" filter="url(#textShadow)">Aravind K J</text>
+    <text x="2" y="194" class="sans" font-size="19.5" font-weight="400" fill="#CBD5E1" letter-spacing="0.2">Turning wild ideas into working AI.</text>
+    <rect x="2" y="226" width="330" height="1.5" fill="url(#accentRule)" />
+
+    <text x="2" y="260" class="mono" font-size="12" fill="#64748B" letter-spacing="1.2">INDIA</text>
+    <circle cx="56" cy="256" r="1.6" fill="#475569" />
+    <text x="68" y="260" class="mono" font-size="12" fill="#64748B" letter-spacing="0.8">github.com/aravindjey</text>
+  </g>
+
+  <!-- RIGHT: 3D HOLOGRAPHIC & ANIMATED SCENE -->
+  <g>
+    <text x="954" y="40" text-anchor="end" class="mono" font-size="10" fill="#475569" letter-spacing="1.8">HOLOGRAPHIC CORE // LIVE 3D</text>
+
+    <!-- Rising Holographic Ambient Motes -->
+    <g fill="#5EEAD4">
+      <circle cx="628" cy="228" r="1.6" class="mote-1" />
+      <circle cx="868" cy="218" r="1.5" fill="#818CF8" class="mote-2" />
+      <circle cx="705" cy="248" r="1.8" class="mote-3" />
+      <circle cx="802" cy="242" r="1.4" fill="#38BDF8" class="mote-4" />
+    </g>
+
+    <!-- Floating 3D Holographic Micro-Voxel (Top-Left Background Parallax) -->
+    <g class="voxel-a" opacity="0.72">
+      <g transform="translate(612, 92)">
+        <polygon points="0,-10 9,-5 0,0 -9,-5" fill="#818CF8" fill-opacity="0.55" stroke="#C7D2FE" stroke-width="0.7" />
+        <polygon points="-9,-5 0,0 0,10 -9,5" fill="#3730A3" fill-opacity="0.6" stroke="#818CF8" stroke-width="0.6" />
+        <polygon points="9,-5 0,0 0,10 9,5" fill="#1E1B4B" fill-opacity="0.7" stroke="#6366F1" stroke-width="0.6" />
+      </g>
+    </g>
+
+    <!-- Floating 3D Holographic Micro-Voxel (Top-Right Foreground Parallax) -->
+    <g class="voxel-b" opacity="0.82">
+      <g transform="translate(888, 96)">
+        <polygon points="0,-11 10,-5.5 0,0 -10,-5.5" fill="#2DD4BF" fill-opacity="0.55" stroke="#CCFBF1" stroke-width="0.75" />
+        <polygon points="-10,-5.5 0,0 0,11 -10,5.5" fill="#0F766E" fill-opacity="0.65" stroke="#2DD4BF" stroke-width="0.65" />
+        <polygon points="10,-5.5 0,0 0,11 10,5.5" fill="#083344" fill-opacity="0.75" stroke="#14B8A6" stroke-width="0.65" />
+      </g>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- 3D HOLOGRAPHIC NODE 0 (IDEA) — EMITTER + LEVITATING PRISM -->
+    <!-- ========================================================= -->
+    <g transform="translate(544, 246)">
+      <!-- 3D Emitter Base Pad -->
+      <ellipse cx="0" cy="14" rx="34" ry="12" fill="#000000" opacity="0.7" />
+      <polygon points="0,-8 30,6 0,20 -30,6" fill="#0F172A" stroke="#6366F1" stroke-opacity="0.65" stroke-width="1" />
+      <polygon points="-30,6 0,20 0,26 -30,12" fill="#090D1A" stroke="#312E81" stroke-width="0.8" />
+      <polygon points="30,6 0,20 0,26 30,12" fill="#060913" stroke="#312E81" stroke-width="0.8" />
+      <ellipse cx="0" cy="6" rx="18" ry="6" fill="#818CF8" fill-opacity="0.22" stroke="#818CF8" stroke-opacity="0.7" stroke-width="0.9" />
+
+      <!-- Upward Hologram Projection Cone + Scanlines -->
+      <polygon points="-18,6 18,6 30,-56 -30,-56" fill="url(#beamZero)" />
+      <polygon points="-18,6 18,6 30,-56 -30,-56" fill="url(#holoScan)" opacity="0.55" />
+
+      <!-- Rising Holographic Data Rings -->
+      <ellipse cx="0" cy="-6" rx="18" ry="6" stroke="#818CF8" stroke-width="0.9" fill="none" class="holo-ring-1" />
+      <ellipse cx="0" cy="-6" rx="18" ry="6" stroke="#A5B4FC" stroke-width="0.8" fill="none" class="holo-ring-2" />
+
+      <!-- Levitating 3D Holographic "0" Cube Prism -->
+      <g class="float-zero holo-shimmer">
+        <g transform="translate(0, -34)">
+          <polygon points="0,-24 21,-12 0,0 -21,-12" fill="url(#holo0Top)" stroke="#C7D2FE" stroke-opacity="0.85" stroke-width="1" />
+          <polygon points="-21,-12 0,0 0,24 -21,12" fill="url(#holo0Left)" stroke="#818CF8" stroke-opacity="0.75" stroke-width="1" />
+          <polygon points="21,-12 0,0 0,24 21,12" fill="url(#holo0Right)" stroke="#818CF8" stroke-opacity="0.75" stroke-width="1" />
+          <!-- Holographic Wireframe Glow & 0 Glyph -->
+          <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" stroke="#A5B4FC" stroke-opacity="0.8" stroke-width="1.1" fill="none" filter="url(#neonGlow)" />
+          <text x="0" y="5" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF" stroke="#1E1B4B" stroke-width="0.9" paint-order="stroke" filter="url(#neonGlow)">0</text>
+        </g>
+      </g>
+
+      <text x="0" y="42" text-anchor="middle" class="mono" font-size="9.5" fill="#818CF8" letter-spacing="1.6">IDEA</text>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- 3D HOLOGRAPHIC NODE 1 (SHIP) — EMITTER + LEVITATING PRISM -->
+    <!-- ========================================================= -->
+    <g transform="translate(938, 246)">
+      <!-- 3D Emitter Base Pad -->
+      <ellipse cx="0" cy="14" rx="34" ry="12" fill="#000000" opacity="0.7" />
+      <polygon points="0,-8 30,6 0,20 -30,6" fill="#08242B" stroke="#2DD4BF" stroke-opacity="0.85" stroke-width="1.1" />
+      <polygon points="-30,6 0,20 0,26 -30,12" fill="#061B20" stroke="#0F766E" stroke-width="0.8" />
+      <polygon points="30,6 0,20 0,26 30,12" fill="#041216" stroke="#0F766E" stroke-width="0.8" />
+      <ellipse cx="0" cy="6" rx="18" ry="6" fill="#2DD4BF" fill-opacity="0.3" stroke="#5EEAD4" stroke-opacity="0.85" stroke-width="1" filter="url(#neonGlow)" />
+
+      <!-- Upward Hologram Projection Cone + Scanlines -->
+      <polygon points="-18,6 18,6 30,-56 -30,-56" fill="url(#beamOne)" />
+      <polygon points="-18,6 18,6 30,-56 -30,-56" fill="url(#holoScan)" opacity="0.7" />
+
+      <!-- Rising Holographic Data Rings -->
+      <ellipse cx="0" cy="-6" rx="18" ry="6" stroke="#2DD4BF" stroke-width="1" fill="none" class="holo-ring-1" />
+      <ellipse cx="0" cy="-6" rx="18" ry="6" stroke="#5EEAD4" stroke-width="0.85" fill="none" class="holo-ring-2" />
+
+      <!-- Levitating 3D Holographic "1" Cube Prism -->
+      <g class="float-one holo-shimmer">
+        <g transform="translate(0, -34)">
+          <polygon points="0,-24 21,-12 0,0 -21,-12" fill="url(#holo1Top)" stroke="#CCFBF1" stroke-opacity="0.9" stroke-width="1" />
+          <polygon points="-21,-12 0,0 0,24 -21,12" fill="url(#holo1Left)" stroke="#2DD4BF" stroke-opacity="0.85" stroke-width="1" />
+          <polygon points="21,-12 0,0 0,24 21,12" fill="url(#holo1Right)" stroke="#2DD4BF" stroke-opacity="0.85" stroke-width="1" />
+          <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" stroke="#5EEAD4" stroke-opacity="0.9" stroke-width="1.2" fill="none" filter="url(#neonGlow)" />
+          <text x="0" y="5" text-anchor="middle" class="mono" font-size="16" font-weight="700" fill="#FFFFFF" stroke="#042F2E" stroke-width="0.9" paint-order="stroke" filter="url(#neonGlow)">1</text>
+        </g>
+      </g>
+
+      <text x="0" y="42" text-anchor="middle" class="mono" font-size="9.5" fill="#2DD4BF" letter-spacing="1.6">SHIP</text>
+    </g>
+
+    <!-- Curved 3D Holographic Plasma Conduits: 0 -> Core -> 1 -->
+    <g fill="none">
+      <!-- Structural Guides -->
+      <path d="M568 206 C616 190, 646 168, 681 154" stroke="#1E293B" stroke-width="1.3" />
+      <path d="M566 218 C616 212, 648 188, 684 170" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4" />
+      <path d="M809 154 C844 168, 874 190, 914 206" stroke="#1E293B" stroke-width="1.3" />
+      <path d="M806 170 C842 188, 874 212, 916 218" stroke="#1E293B" stroke-width="1" stroke-dasharray="3 4" />
+
+      <!-- Animated Luminous Energy Packets -->
+      <path d="M568 206 C616 190, 646 168, 681 154" stroke="#818CF8" stroke-width="2.1" stroke-linecap="round" class="beam-flow" filter="url(#neonGlow)" />
+      <path d="M566 218 C616 212, 648 188, 684 170" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" class="beam-flow-3" filter="url(#neonGlow)" />
+      <path d="M809 154 C844 168, 874 190, 914 206" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round" class="beam-flow-2" filter="url(#neonGlow)" />
+      <path d="M806 170 C842 188, 874 212, 916 218" stroke="#5EEAD4" stroke-width="1.6" stroke-linecap="round" class="beam-flow-3" filter="url(#neonGlow)" />
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- CENTRAL LEVITATING 3D HOLOGRAPHIC HYPERCUBE (TESSERACT)   -->
+    <!-- ========================================================= -->
+    <g class="float-cube">
+      <g transform="translate(745, 146)">
+        <!-- BACK HALF of 3D Tilted Orbital Rings -->
+        <path d="M-110 31 A114 34 -16 0 1 110 -31" stroke="url(#orbitGrad)" stroke-width="1.4" stroke-opacity="0.45" fill="none" />
+        <path d="M-96 -39 A104 30 22 0 1 96 39" stroke="#818CF8" stroke-width="1.15" stroke-opacity="0.34" stroke-dasharray="4 5" fill="none" />
+
+        <!-- Outer Cube Back Wireframe -->
+        <g stroke="#334155" stroke-width="1" stroke-dasharray="3 3" opacity="0.55">
+          <line x1="0" y1="-74" x2="0" y2="0" />
+          <line x1="-64" y1="37" x2="0" y2="0" />
+          <line x1="64" y1="37" x2="0" y2="0" />
+        </g>
+
+        <!-- Outer Holographic Glass Faces + Scanlines -->
+        <polygon points="0,-74 64,-37 0,0 -64,-37" fill="url(#cubeTop)" />
+        <polygon points="-64,-37 0,0 0,74 -64,37" fill="url(#cubeLeft)" />
+        <polygon points="64,-37 0,0 0,74 64,37" fill="url(#cubeRight)" />
+        <polygon points="0,-74 64,-37 64,37 0,74 -64,37 -64,-37" fill="url(#holoScan)" opacity="0.45" />
+
+        <!-- Inner Independently Levitating Glowing 3D AI Core -->
+        <g class="float-core">
+          <g stroke="#2DD4BF" stroke-width="0.9" stroke-opacity="0.45">
+            <line x1="0" y1="-74" x2="0" y2="-32" />
+            <line x1="64" y1="-37" x2="28" y2="-16" />
+            <line x1="-64" y1="-37" x2="-28" y2="-16" />
+            <line x1="64" y1="37" x2="28" y2="16" />
+            <line x1="-64" y1="37" x2="-28" y2="16" />
+            <line x1="0" y1="74" x2="0" y2="32" />
+          </g>
+
+          <g filter="url(#coreBloom)">
+            <polygon points="0,-32 28,-16 0,0 -28,-16" fill="url(#coreTop)" />
+            <polygon points="-28,-16 0,0 0,32 -28,16" fill="url(#coreLeft)" />
+            <polygon points="28,-16 0,0 0,32 28,16" fill="url(#coreRight)" />
+          </g>
+          <path d="M0,-32 L28,-16 L28,16 L0,32 L-28,16 L-28,-16 Z M0,0 L0,32 M0,0 L28,-16 M0,0 L-28,-16" stroke="#CCFBF1" stroke-width="0.95" stroke-opacity="0.9" fill="none" />
+        </g>
+
+        <!-- Outer Cube Specular Glass Edges -->
+        <polygon points="0,-74 64,-37 64,37 0,74 -64,37 -64,-37" stroke="#5EEAD4" stroke-opacity="0.65" stroke-width="1.35" fill="none" />
+        <line x1="0" y1="0" x2="0" y2="74" stroke="#2DD4BF" stroke-opacity="0.58" stroke-width="1.2" />
+        <line x1="0" y1="0" x2="64" y2="-37" stroke="#99F6E4" stroke-opacity="0.72" stroke-width="1.2" />
+        <line x1="0" y1="0" x2="-64" y2="-37" stroke="#A5B4FC" stroke-opacity="0.68" stroke-width="1.2" />
+
+        <!-- Glowing Vertices -->
+        <circle cx="0" cy="-74" r="2.6" fill="#CCFBF1" filter="url(#neonGlow)" />
+        <circle cx="64" cy="-37" r="2.2" fill="#5EEAD4" />
+        <circle cx="-64" cy="-37" r="2.2" fill="#A5B4FC" />
+        <circle cx="0" cy="0" r="2.7" fill="#FFFFFF" filter="url(#neonGlow)" />
+
+        <!-- FRONT HALF of 3D Tilted Orbital Rings -->
+        <path d="M96 39 A104 30 22 0 1 -96 -39" stroke="#818CF8" stroke-width="1.2" stroke-opacity="0.5" stroke-dasharray="4 5" fill="none" />
+        <path d="M110 -31 A114 34 -16 0 1 -110 31" stroke="url(#orbitGrad)" stroke-width="2" fill="none" filter="url(#neonGlow)" />
+
+        <!-- LIVE ORBITING 3D HOLOGRAPHIC SATELLITES (SMIL animateMotion!) -->
+        <!-- Cyan 3D Orb on Primary Tilted Ring -->
+        <circle r="4.6" fill="url(#orbCyan)" filter="url(#neonGlow)">
+          <animateMotion dur="6.5s" repeatCount="indefinite">
+            <mpath href="#orbitPathMain" />
+          </animateMotion>
+        </circle>
+
+        <!-- Second Trailing Orb (180 deg offset) on Primary Ring -->
+        <circle r="3.4" fill="url(#orbViolet)" filter="url(#neonGlow)">
+          <animateMotion dur="6.5s" begin="-3.25s" repeatCount="indefinite">
+            <mpath href="#orbitPathMain" />
+          </animateMotion>
+        </circle>
+
+        <!-- Violet 3D Orb on Secondary Counter-Tilted Ring -->
+        <circle r="3.8" fill="url(#orbViolet)" filter="url(#neonGlow)">
+          <animateMotion dur="8.4s" repeatCount="indefinite">
+            <mpath href="#orbitPathSec" />
+          </animateMotion>
+        </circle>
+      </g>
+    </g>
+  </g>
+</svg>

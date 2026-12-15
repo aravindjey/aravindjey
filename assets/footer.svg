@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 56" width="1000" height="56" fill="none">
+  <defs>
+    <linearGradient id="lineBase" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#334155" stop-opacity="1" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="linePulse" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="50%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes scan {
+      0% { stroke-dashoffset: 1000; }
+      100% { stroke-dashoffset: -1000; }
+    }
+    .scanner {
+      stroke-dasharray: 140 860;
+      animation: scan 4.5s linear infinite;
+    }
+  </style>
+
+  <line x1="20" y1="14" x2="980" y2="14" stroke="url(#lineBase)" stroke-width="1" />
+  <line x1="20" y1="14" x2="980" y2="14" stroke="url(#linePulse)" stroke-width="1.6" stroke-linecap="round" class="scanner" />
+
+  <text x="500" y="42" text-anchor="middle" class="mono" font-size="11" fill="#64748B" letter-spacing="2.4">ARAVIND K J  ·  0 → 1  ·  INDIA</text>
+</svg>
