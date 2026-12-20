@@ -1,77 +1,83 @@
-<!-- =========================================================
-     ARAVIND K J | GITHUB PROFILE README
-     Replace all placeholders with your information.
-     ========================================================= -->
-
-<!-- ===================== HERO BANNER ===================== -->
+<!-- ========================================================= -->
+<!--                  ARAVIND K J | GITHUB PROFILE              -->
+<!-- ========================================================= -->
 
 <div align="center">
 
+<!-- LIGHT / DARK MODE BANNER -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=ARAVIND%20K%20J&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Systems&descAlignY=58&descSize=18">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=ARAVIND%20K%20J&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Systems&descAlignY=58&descSize=18">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=ARAVIND%20K%20J&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligent%20Systems&descAlignY=58&descSize=18" alt="Profile Banner">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=ARAVIND%20K%20J&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20Exploring%20AI&descAlignY=58&descSize=16&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=220&section=header&text=ARAVIND%20K%20J&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20Exploring%20AI&descAlignY=58&descSize=16&animation=fadeIn">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=ARAVIND%20K%20J&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Systems%20%7C%20Exploring%20AI&descAlignY=58&descSize=16&animation=fadeIn" alt="Aravind K J banner"/>
 </picture>
 
 <br/>
 
 # Hey there, I'm ARAVIND K J 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=AI%2FML+Engineer+in+the+Making;Building+Intelligent+Systems+%26+AI+Agents;Exploring+Autonomous+AI+%26+Scientific+Discovery;Turning+Ideas+Into+Real-World+Products;Always+Learning.+Always+Building." alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Engineer;Building+Intelligent+Systems;Exploring+Autonomous+AI+%26+Agents;Data+Science+%7C+MLOps+%7C+Software+Engineering;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG"/>
 
 <br/>
 
-<img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1a1b27&logo=github&logoColor=white" alt="Followers">
-<img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Total%20Stars&style=for-the-badge&color=F8BBD0&labelColor=1a1b27&logo=github&logoColor=white" alt="Stars">
-<img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views">
+<p>
+  <a href="https://github.com/aravindjey">
+    <img src="https://img.shields.io/github/followers/aravindjey?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1a1b27" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/aravindjey?tab=repositories">
+    <img src="https://img.shields.io/github/stars/aravindjey?label=Total%20Stars&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="GitHub Stars"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=aravindjey&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
+</p>
 
-<br/><br/>
+<br/>
 
-**AI/ML Developer · Software Engineer · Research Enthusiast**
+**AI/ML Engineer • Developer • Research Enthusiast**
 
-*"Building beyond the ordinary, one commit at a time."*
+*Engineering intelligent solutions, exploring ambitious ideas, and building things that matter.*
+
+<br/>
 
 </div>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
+<!-- ====================== ABOUT ME ====================== -->
 
-<h2 align="center">💫 About Me</h2>
+<h2 align="center">🌸 About Me</h2>
 
 <table align="center" border="0">
 <tr>
 <td width="65%" valign="middle">
 
-### Hi, I'm [YOUR_NAME]!
+### Hey! I'm Aravind 👨‍💻
 
-I'm a passionate developer interested in building intelligent, scalable, and impactful technology.
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-- 🎓 Currently pursuing **[YOUR_DEGREE]** at **[YOUR_UNIVERSITY]**.
-- 🤖 Exploring Artificial Intelligence & Machine Learning.
-- 🧠 Interested in LLMs, Autonomous AI and AI Agents.
-- 🔬 Passionate about research and scientific discovery.
-- ⚙️ Building intelligent systems and real-world applications.
-- 🌱 Currently learning advanced AI engineering and system design.
-- 🎯 Goal: Build technology that creates meaningful impact.
-- 💡 Philosophy: Learn deeply, build consistently, innovate continuously.
+I'm passionate about building intelligent systems that combine machine learning, software engineering, and autonomous AI.
 
-**Currently working on:**  
-`[YOUR_CURRENT_PROJECT]`
+- 🔭 Currently exploring **Autonomous AI & Scientific Discovery**.
+- 🧠 Interested in **LLMs, Agentic AI, Deep Learning & MLOps**.
+- 🚀 Building projects that solve real-world problems.
+- 🔬 Exploring research opportunities in AI and emerging technologies.
+- 💻 Strengthening my foundations in Data Structures & Algorithms.
+- 🎯 Aspiring to become an engineer at a leading product-based technology company.
+- 🌱 Always learning. Always experimenting. Always building.
+
+**My philosophy:** Build from 0 to 1. Understand deeply. Execute relentlessly.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="[YOUR_PROFILE_IMAGE_URL]" width="260" alt="Developer Illustration">
+<img src="https://github.com/user-attachments/assets/YOUR_IMAGE_ID" width="100%" alt="Aravind coding illustration"/>
 
-<br/><br/>
+<br/>
 
-**[YOUR_NAME]**
-
-`AI/ML Engineer`
-
-`Developer | Researcher`
+<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-EF93C4?style=flat-square"/>
+<br/>
+<img src="https://img.shields.io/badge/Mindset-Continuous%20Learning-F8BBD0?style=flat-square"/>
+<br/>
+<img src="https://img.shields.io/badge/Status-Building%20Something%20New-FF69B4?style=flat-square"/>
 
 </td>
 </tr>
@@ -79,81 +85,188 @@ I'm a passionate developer interested in building intelligent, scalable, and imp
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+<!-- ====================== TECH STACK ====================== -->
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<h2 align="center">⚡ Tech Stack & Technologies</h2>
 
 <div align="center">
 
-### Programming Languages
+### Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,rust&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,rust&theme=dark" alt="Programming Languages"/>
+
+<br/><br/>
 
 ### AI / Machine Learning
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="AI ML Technologies"/>
+
+<br/><br/>
 
 ### Web Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,html,css&theme=dark" alt="Web Development"/>
+
+<br/><br/>
 
 ### Databases & Infrastructure
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,docker,aws,gcp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,aws,gcp,git,github,linux&theme=dark" alt="Databases and Infrastructure"/>
 
-### Development Tools
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,figma&theme=dark" />
+### Tools & Platforms
 
-<br/>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,figma,vercel&theme=dark" alt="Developer Tools"/>
 
-**Additional Technologies**
+<br/><br/>
 
-`LangChain` · `LangGraph` · `RAG` · `LLM Fine-Tuning` · `NetworkX` · `Google OR-Tools` · `MLOps`
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-FF69B4?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ===================== GITHUB STATISTICS ===================== -->
+<!-- ====================== FEATURED PROJECTS ====================== -->
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🧬 GENESIS</h3>
+
+<p align="center">
+An exploration into language models and intelligent text generation.
+</p>
+
+<p align="center">
+<code>LLMs</code> <code>Deep Learning</code> <code>NLP</code>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🔬 SCIENTIA</h3>
+
+<p align="center">
+An autonomous AI research scientist for scientific discovery.
+</p>
+
+<p align="center">
+<code>Agentic AI</code> <code>Research</code> <code>LLMs</code>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">👁️ SENTINEL</h3>
+
+<p align="center">
+An intelligent adaptive computer vision system.
+</p>
+
+<p align="center">
+<code>Computer Vision</code> <code>Deep Learning</code>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">⚡ INFERX</h3>
+
+<p align="center">
+Exploring efficient and optimized LLM inference.
+</p>
+
+<p align="center">
+<code>LLM</code> <code>Inference</code> <code>Optimization</code>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🎮 ATLAS</h3>
+
+<p align="center">
+An exploration into reinforcement learning and intelligent decision-making.
+</p>
+
+<p align="center">
+<code>Reinforcement Learning</code> <code>AI</code>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ PHANTOM</h3>
+
+<p align="center">
+Predictive self-healing machine learning systems.
+</p>
+
+<p align="center">
+<code>MLOps</code> <code>Predictive AI</code> <code>Automation</code>
+</p>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<!-- ====================== GITHUB STATISTICS ====================== -->
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
-<a href="https://github.com/[YOUR_USERNAME]">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&theme=radical&include_all_commits=true&count_private=true&border_color=EF93C4&title_color=EF93C4&icon_color=FF69B4&text_color=FFFFFF&bg_color=0D1117" alt="GitHub Stats"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aravindjey&show_icons=true&theme=omni&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
 
-<a href="https://github.com/[YOUR_USERNAME]">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&theme=radical&border_color=EF93C4&title_color=EF93C4&text_color=FFFFFF&bg_color=0D1117&langs_count=8" alt="Top Languages"/>
-</a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindjey&layout=compact&theme=omni&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=radical&hide_border=false&border=EF93C4&ring=FF69B4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF&background=0D1117" alt="GitHub Streak"/>
+### 🔥 Contribution Streak
+
+<img width="75%" src="https://streak-stats.demolab.com?user=aravindjey&theme=omni&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&stroke=EF93C4" alt="GitHub Streak"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=false&border_color=EF93C4&custom_title=Contribution%20Activity" alt="GitHub Activity Graph"/>
+### 📈 Contribution Activity
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=aravindjey&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&custom_title=Aravind's%20Contribution%20Graph" alt="Contribution Activity Graph"/>
 
 </div>
 
 ---
 
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+<!-- ====================== CONTRIBUTION SNAKE ====================== -->
 
-<h2 align="center">🐍 Contribution Snake</h2>
+<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake">
+<img src="https://raw.githubusercontent.com/aravindjey/aravindjey/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation"/>
 
 </div>
 
 <!--
-=========================================================
-GITHUB ACTION SETUP
+GITHUB ACTION SETUP:
 
 Create this file:
 
@@ -165,7 +278,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -179,7 +292,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate Snake
+      - name: Generate Snake Animation
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
@@ -187,7 +300,7 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Deploy to Output Branch
+      - name: Push Snake Animation
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
@@ -195,97 +308,82 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-=========================================================
+After adding the workflow:
+1. Open your repository's Actions tab.
+2. Enable GitHub Actions if necessary.
+3. Run Generate Contribution Snake manually.
+4. The workflow creates an output branch.
+5. Your contribution snake will appear in this README.
 -->
 
 ---
 
-<!-- ===================== FEATURED PROJECTS ===================== -->
+<!-- ====================== CONNECT ====================== -->
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2 align="center">🌐 Let's Connect!</h2>
+
+<p align="center">
+  <i>Have an interesting idea, research opportunity, or collaboration in mind?</i>
+  <br/>
+  <i>Let's build something extraordinary together!</i>
+</p>
 
 <div align="center">
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_1]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_1]&theme=radical&border_color=EF93C4" alt="Project 1">
+<a href="https://www.linkedin.com/in/aravindkj-ai/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_2]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_2]&theme=radical&border_color=EF93C4" alt="Project 2">
+<a href="https://x.com/YOUR_USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/X-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_3]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_3]&theme=radical&border_color=EF93C4" alt="Project 3">
+<a href="https://instagram.com/YOUR_USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<a href="https://github.com/[YOUR_USERNAME]/[PROJECT_4]">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=[YOUR_USERNAME]&repo=[PROJECT_4]&theme=radical&border_color=EF93C4" alt="Project 4">
+<a href="https://tiktok.com/@YOUR_USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
 </a>
 
-<br/><br/>
+<a href="https://youtube.com/@YOUR_CHANNEL" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
 
-<a href="https://github.com/[YOUR_USERNAME]?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore%20All%20Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories">
+<a href="mailto:YOUR_EMAIL@gmail.com">
+  <img src="https://img.shields.io/badge/Email-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
-
-<h2 align="center">🌐 Let's Connect</h2>
+<!-- ====================== QUOTE ====================== -->
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+### 💭 A Little Reminder
 
-<a href="https://x.com/[YOUR_X_USERNAME]" target="_blank">
-  <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=4000&pause=1500&color=EF93C4&center=true&vCenter=true&width=650&lines=Dream+big.+Build+bigger.;Consistency+beats+motivation.;Stay+curious.+Keep+creating.;The+future+belongs+to+those+who+build." alt="Motivational Typing SVG"/>
 
-<a href="https://instagram.com/[YOUR_INSTAGRAM_USERNAME]" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
+<br/>
 
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]" target="_blank">
-  <img src="https://img.shields.io/badge/TikTok-Follow-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-</a>
+**Thanks for visiting my profile!**
 
-<a href="https://youtube.com/@[YOUR_YOUTUBE_USERNAME]" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
-</a>
-
-<a href="mailto:[YOUR_EMAIL]">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-<br/><br/>
-
-**Open to collaborations, research opportunities and exciting projects!**
+⭐ If you find something interesting, consider giving it a star!
 
 </div>
 
----
+<!-- ====================== FOOTER ====================== -->
 
-<!-- ===================== FOOTER ===================== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=120&section=footer&animation=fadeIn">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=fadeIn" alt="Waving pink footer"/>
+</picture>
 
 <div align="center">
 
-### 💗 Thanks for visiting!
-
-**If you find something interesting here, consider leaving a ⭐!**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer&animation=twinkling" width="100%" alt="Waving Footer">
-
-<br/>
-
-**Made with 💗 by [YOUR_NAME]**
-
-`© [YEAR] · All rights reserved.`
+<sub>Designed with 💗 by ARAVIND K J | © 2026</sub>
 
 </div>
