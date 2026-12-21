@@ -76,7 +76,7 @@ I'm passionate about engineering intelligent systems, exploring emerging AI arch
 <br/>
 <img src="https://img.shields.io/badge/INTEREST-Agentic%20AI-6366F1?style=flat-square" alt="Interest: Agentic AI"/>
 <br/>
-<img src="https://img.shields.io/badge/MINDSET-Always%20Learning-0EA5E9?style=flat-square" alt="Mindset: Always Learning"/>
+<img src="https://img.shields.io/badge/MINDSET-Curiosity%20%E2%86%92%20Code%20%E2%86%92%20Creation-0EA5E9?style=flat-square" alt="Mindset: Curiosity → Code → Creation"/>
 
 </td>
 </tr>
