@@ -48,19 +48,23 @@
 <tr>
 <td width="65%" valign="middle">
 
-I'm **Aravind K J**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
+```python
+class AravindKJ:
+    role = "AI/ML Engineer & CS Researcher"
+    base = "Bengaluru, India"
+    past = "Data Science Intern @ First Quadrant Labs"
 
-I'm passionate about engineering intelligent systems, exploring emerging AI architectures and developing practical software solutions.
+    loop = ["Curiosity", "Code", "Creation"]
 
-- 🔭 Exploring Autonomous AI and Scientific Discovery.
-- 🧠 Interested in LLMs, Agentic AI and Deep Learning.
-- 🔬 Working on research-oriented AI and IoT security.
-- ⚙️ Exploring MLOps, AIOps and intelligent automation.
-- 💻 Strengthening Data Structures and Algorithms using Python.
-- 🚀 Building projects that combine research with engineering.
-- 🎯 Aspiring to become an engineer at a leading product-based technology company.
+    building = [
+        "AI agent firewalls against PII leaks",
+        "Tanglish voice & multi-agent platforms",
+        "Autonomous AI for scientific discovery",
+    ]
 
-**Current focus:** AI Engineering, Machine Learning, Software Development and Research.
+    research = "Drift-adaptive deep learning for IoT"
+    site = "https://www.aravindkj.dev"
+```
 
 </td>
 
