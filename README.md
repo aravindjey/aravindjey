@@ -1,6 +1,6 @@
 <!-- ======================================================
      ARAVIND K J | GITHUB PROFILE README
-     Theme: Premium Pink | AI / ML / Software Engineering
+     Theme: Electric Blue & Cyan | AI / ML / Software Engineering
 ====================================================== -->
 
 <!-- ================= HEADER ================= -->
@@ -8,23 +8,23 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8BBD0%2C50:EF93C4%2C100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
-  <img width="100%" alt="Aravind K J banner" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0284C7%2C50:0EA5E9%2C100:6366F1&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0EA5E9%2C50:38BDF8%2C100:6366F1&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
+  <img width="100%" alt="Aravind K J banner" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0284C7%2C50:0EA5E9%2C100:6366F1&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
 </picture>
 
 <br/>
 
 # Hey there, I'm ARAVIND K J 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Developer;Building+Intelligent+Systems;Exploring+Autonomous+AI+%26+Scientific+Discovery;LLMs+%7C+Agentic+AI+%7C+MLOps;Turning+Ideas+Into+Engineering+Solutions" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Developer;Building+Intelligent+Systems;Exploring+Autonomous+AI+%26+Scientific+Discovery;LLMs+%7C+Agentic+AI+%7C+MLOps;Turning+Ideas+Into+Engineering+Solutions" alt="Typing animation"/>
 
 <br/>
 
 <p align="center">
-  <a href="https://github.com/aravindjey"><img src="https://img.shields.io/github/followers/aravindjey?style=for-the-badge&color=EF93C4&labelColor=161B22&logo=github" alt="GitHub Followers"/></a>
-  <a href="https://github.com/aravindjey?tab=repositories"><img src="https://img.shields.io/github/stars/aravindjey?style=for-the-badge&color=F8BBD0&labelColor=161B22&logo=github" alt="GitHub Stars"/></a>
-  <img src="https://komarev.com/ghpvc/?username=aravindjey&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <a href="https://github.com/aravindjey"><img src="https://img.shields.io/github/followers/aravindjey?style=for-the-badge&color=0EA5E9&labelColor=161B22&logo=github" alt="GitHub Followers"/></a>
+  <a href="https://github.com/aravindjey?tab=repositories"><img src="https://img.shields.io/github/stars/aravindjey?style=for-the-badge&color=38BDF8&labelColor=161B22&logo=github" alt="GitHub Stars"/></a>
+  <img src="https://komarev.com/ghpvc/?username=aravindjey&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
 <br/>
@@ -41,7 +41,7 @@
 
 <!-- ================= ABOUT ME ================= -->
 
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center">👨‍💻 About Me</h2>
 
 <table>
 <tr>
@@ -69,13 +69,13 @@ I'm passionate about engineering intelligent systems, exploring emerging AI arch
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ML-EF93C4?style=flat-square" alt="Focus: AI & ML"/>
+<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ML-0EA5E9?style=flat-square" alt="Focus: AI & ML"/>
 <br/>
-<img src="https://img.shields.io/badge/PRIMARY%20LANGUAGE-Python-F8BBD0?style=flat-square" alt="Primary Language: Python"/>
+<img src="https://img.shields.io/badge/PRIMARY%20LANGUAGE-Python-0284C7?style=flat-square" alt="Primary Language: Python"/>
 <br/>
-<img src="https://img.shields.io/badge/INTEREST-Agentic%20AI-FF69B4?style=flat-square" alt="Interest: Agentic AI"/>
+<img src="https://img.shields.io/badge/INTEREST-Agentic%20AI-6366F1?style=flat-square" alt="Interest: Agentic AI"/>
 <br/>
-<img src="https://img.shields.io/badge/MINDSET-Always%20Learning-EF93C4?style=flat-square" alt="Mindset: Always Learning"/>
+<img src="https://img.shields.io/badge/MINDSET-Always%20Learning-0EA5E9?style=flat-square" alt="Mindset: Always Learning"/>
 
 </td>
 </tr>
@@ -126,9 +126,9 @@ I'm passionate about engineering intelligent systems, exploring emerging AI arch
 ### Other Technologies
 
 <img src="https://img.shields.io/badge/Google%20OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google OR-Tools"/>
-<img src="https://img.shields.io/badge/RAG-EF93C4?style=for-the-badge" alt="RAG"/>
-<img src="https://img.shields.io/badge/LLMs-FF69B4?style=for-the-badge" alt="LLMs"/>
-<img src="https://img.shields.io/badge/Generative%20AI-F8BBD0?style=for-the-badge" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/LLMs-6366F1?style=for-the-badge" alt="LLMs"/>
+<img src="https://img.shields.io/badge/Generative%20AI-0284C7?style=for-the-badge" alt="Generative AI"/>
 
 </div>
 
@@ -156,7 +156,7 @@ AI-powered fitness coaching platform.
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/FITMIND-AI"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore FITMIND-AI"/></a>
+<a href="https://github.com/aravindjey/FITMIND-AI"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore FITMIND-AI"/></a>
 </p>
 
 </td>
@@ -174,7 +174,7 @@ Multi-agent AI platform for Tamil Nadu startup founders combining LangGraph orch
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/VANIGAM"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore VANIGAM"/></a>
+<a href="https://github.com/aravindjey/VANIGAM"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore VANIGAM"/></a>
 </p>
 
 </td>
@@ -195,7 +195,7 @@ Autonomous Tanglish (code-mixed Tamil/English) voice agent and civic grievance r
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/kural"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kural"/></a>
+<a href="https://github.com/aravindjey/kural"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kural"/></a>
 </p>
 
 </td>
@@ -213,7 +213,7 @@ Agent data-firewall that prevents AI agents from leaking sensitive Indian PII (A
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/S.H.I.E.L.D-101"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kavach"/></a>
+<a href="https://github.com/aravindjey/S.H.I.E.L.D-101"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kavach"/></a>
 </p>
 
 </td>
@@ -303,21 +303,21 @@ Researching lightweight intrusion detection systems capable of adapting to chang
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/aravindjey"><img height="165" src="https://github-readme-stats.vercel.app/api?username=aravindjey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github" alt="GitHub Statistics"/></a>
-  <a href="https://github.com/aravindjey"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindjey&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/></a>
+  <a href="https://github.com/aravindjey"><img height="165" src="https://github-readme-stats.vercel.app/api?username=aravindjey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0&rank_icon=github" alt="GitHub Statistics"/></a>
+  <a href="https://github.com/aravindjey"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindjey&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages"/></a>
 </p>
 
 <br/>
 
 ### 🔥 Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=aravindjey&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&currStreakNum=FFFFFF&sideLabels=EF93C4&sideNums=F8BBD0&dates=F8BBD0&stroke=EF93C4" alt="GitHub Contribution Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=aravindjey&hide_border=true&background=0D1117&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideLabels=38BDF8&sideNums=E2E8F0&dates=BAE6FD&stroke=38BDF8" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
 ### 📈 Contribution Activity
 
-<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aravindjey&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&custom_title=Aravind%27s%20Contribution%20Activity" alt="GitHub Activity Graph"/>
+<img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aravindjey&bg_color=0D1117&color=BAE6FD&line=38BDF8&point=6366F1&area=true&area_color=0EA5E9&hide_border=true&custom_title=Aravind%27s%20Contribution%20Activity" alt="GitHub Activity Graph"/>
 
 </div>
 
@@ -351,7 +351,7 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 
 <p align="center">
   <a href="https://github.com/aravindjey"><img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/aravindkj-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/aravindkj-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
 </p>
 
 </div>
@@ -362,9 +362,9 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 
 <div align="center">
 
-### 💗 Keep Learning. Keep Building. Keep Growing.
+### ✨ Keep Learning. Keep Building. Keep Growing.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Curiosity+drives+innovation.;Ideas+become+reality+through+execution.;Build+something+that+matters." alt="Motivational typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Curiosity+drives+innovation.;Ideas+become+reality+through+execution.;Build+something+that+matters." alt="Motivational typing animation"/>
 
 <br/><br/>
 
@@ -374,18 +374,18 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 
 <br/>
 
-<img src="https://img.shields.io/badge/BUILT%20WITH-CURIOSITY%20%26%20PASSION-EF93C4?style=for-the-badge" alt="Built with Curiosity & Passion"/>
+<img src="https://img.shields.io/badge/BUILT%20WITH-CURIOSITY%20%26%20PASSION-0EA5E9?style=for-the-badge" alt="Built with Curiosity & Passion"/>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&height=120&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0%2C50:EF93C4%2C100:FF69B4&height=120&section=footer"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&height=120&section=footer" alt="Pink waving footer"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7%2C50:0EA5E9%2C100:6366F1&height=120&section=footer"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9%2C50:38BDF8%2C100:6366F1&height=120&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7%2C50:0EA5E9%2C100:6366F1&height=120&section=footer" alt="Electric blue waving footer"/>
 </picture>
 
 <div align="center">
 
-<sub>© 2026 Aravind K J · Crafted with 💗</sub>
+<sub>© 2026 Aravind K J · Crafted with 💙</sub>
 
 </div>
