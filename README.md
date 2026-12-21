@@ -8,9 +8,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8BBD0,50:EF93C4,100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
-  <img width="100%" alt="Aravind K J banner" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:EF93C4,50:F8BBD0,100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:F8BBD0%2C50:EF93C4%2C100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
+  <img width="100%" alt="Aravind K J banner" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&text=ARAVIND%20K%20J&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Engineering&descAlignY=58&descSize=14&animation=fadeIn">
 </picture>
 
 <br/>
@@ -22,12 +22,8 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/aravindjey">
-    <img src="https://img.shields.io/github/followers/aravindjey?style=for-the-badge&color=EF93C4&labelColor=161B22&logo=github" alt="GitHub Followers"/>
-  </a>
-  <a href="https://github.com/aravindjey?tab=repositories">
-    <img src="https://img.shields.io/github/stars/aravindjey?style=for-the-badge&color=F8BBD0&labelColor=161B22&logo=github" alt="GitHub Stars"/>
-  </a>
+  <a href="https://github.com/aravindjey"><img src="https://img.shields.io/github/followers/aravindjey?style=for-the-badge&color=EF93C4&labelColor=161B22&logo=github" alt="GitHub Followers"/></a>
+  <a href="https://github.com/aravindjey?tab=repositories"><img src="https://img.shields.io/github/stars/aravindjey?style=for-the-badge&color=F8BBD0&labelColor=161B22&logo=github" alt="GitHub Stars"/></a>
   <img src="https://komarev.com/ghpvc/?username=aravindjey&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
@@ -160,9 +156,7 @@ AI-powered fitness coaching platform.
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/FITMIND-AI">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore FITMIND-AI"/>
-</a>
+<a href="https://github.com/aravindjey/FITMIND-AI"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore FITMIND-AI"/></a>
 </p>
 
 </td>
@@ -180,9 +174,7 @@ Multi-agent AI platform for Tamil Nadu startup founders combining LangGraph orch
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/VANIGAM">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore VANIGAM"/>
-</a>
+<a href="https://github.com/aravindjey/VANIGAM"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore VANIGAM"/></a>
 </p>
 
 </td>
@@ -203,9 +195,7 @@ Autonomous Tanglish (code-mixed Tamil/English) voice agent and civic grievance r
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/kural">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kural"/>
-</a>
+<a href="https://github.com/aravindjey/kural"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kural"/></a>
 </p>
 
 </td>
@@ -223,9 +213,7 @@ Agent data-firewall that prevents AI agents from leaking sensitive Indian PII (A
 </p>
 
 <p align="center">
-<a href="https://github.com/aravindjey/S.H.I.E.L.D-101">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kavach"/>
-</a>
+<a href="https://github.com/aravindjey/S.H.I.E.L.D-101"><img src="https://img.shields.io/badge/EXPLORE%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Kavach"/></a>
 </p>
 
 </td>
@@ -315,12 +303,8 @@ Researching lightweight intrusion detection systems capable of adapting to chang
 <div align="center">
 
 <p align="center">
-  <a href="https://github.com/aravindjey">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=aravindjey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github" alt="GitHub Statistics"/>
-  </a>
-  <a href="https://github.com/aravindjey">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindjey&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/>
-  </a>
+  <a href="https://github.com/aravindjey"><img height="165" src="https://github-readme-stats.vercel.app/api?username=aravindjey&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&rank_icon=github" alt="GitHub Statistics"/></a>
+  <a href="https://github.com/aravindjey"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aravindjey&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/></a>
 </p>
 
 <br/>
@@ -366,12 +350,8 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 </p>
 
 <p align="center">
-  <a href="https://github.com/aravindjey">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/aravindkj-ai/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/>
-  </a>
+  <a href="https://github.com/aravindjey"><img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/aravindkj-ai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAgMS0yLjA2My0yLjA2NSAyLjA2NCAyLjA2NCAwIDEgMSAyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
 </p>
 
 </div>
@@ -399,9 +379,9 @@ I'm always interested in connecting with developers, AI enthusiasts, researchers
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=120&section=footer"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" alt="Pink waving footer"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&height=120&section=footer"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0%2C50:EF93C4%2C100:FF69B4&height=120&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4%2C50:F8BBD0%2C100:FF69B4&height=120&section=footer" alt="Pink waving footer"/>
 </picture>
 
 <div align="center">
